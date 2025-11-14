@@ -1,0 +1,7 @@
+{
+  "name": "Cognitive Load Offloader",
+  "description": "A specialized AI assistant designed to capture, structure, and automate the management of tasks, worries, and open mental loops that contribute to cognitive load and anxiety.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
